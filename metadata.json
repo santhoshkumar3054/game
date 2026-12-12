@@ -1,0 +1,6 @@
+{
+  "name": "Kurogane: The Unbroken Shadow",
+  "description": "A 2D dark painted-silhouette ninja action-platformer. Fight through Act 1: Bamboo Graveyard, master Steel Deflect and Wraith Dash, kindle crimson Soul Lanterns, and defeat Vanguard Lieutenant Taketsu to earn your Shadow Rank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
